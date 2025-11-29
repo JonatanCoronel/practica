@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); /* Cargamos un css externo */
+
+*{
+    color: rgb(6, 6, 6);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+
+}
+
+.fondo{
+    font-size: 18px;
+    height: 600px;
+    width: 400px;
+    background-color: rgb(146, 143, 143);
+    padding: 10px;
+    border: 10px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+ol {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
